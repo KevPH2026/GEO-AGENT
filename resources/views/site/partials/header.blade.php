@@ -10,6 +10,7 @@
                     @if(!empty($siteLogo))
                         <img src="{{ $siteLogo }}" alt="{{ $siteName }}" class="h-9 w-auto max-w-48 object-contain">
                     @else
+                        <span class="site-brand-mark" aria-hidden="true"></span>
                         <span class="text-lg sm:text-xl font-bold text-gray-900">{{ $siteName }}</span>
                     @endif
                 </a>

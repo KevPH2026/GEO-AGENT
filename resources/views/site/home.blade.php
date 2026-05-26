@@ -4,15 +4,33 @@
     <div class="site-container px-4 sm:px-6 lg:px-8 py-8">
         @if($search === '' && ! $category && ! $categoryMissing && (int) request('page', 1) === 1)
             <section class="home-hero article-shell mb-10">
-                <div class="px-6 py-7 sm:px-8">
-                    <h1 class="home-hero-title text-gray-900 mb-3">{{ $siteTitle }}</h1>
-                    <p class="home-hero-copy text-gray-600">
-                        {{ $siteSubtitle !== '' ? $siteSubtitle : ($siteDescription !== '' ? $siteDescription : __('site.home_hero_fallback')) }}
-                    </p>
-                    <form method="get" action="{{ route('site.home') }}" class="mt-6 max-w-xl flex flex-wrap gap-2">
-                        <input type="search" name="search" value="{{ $search }}" placeholder="{{ __('site.search_placeholder') }}" class="flex-1 min-w-[12rem] border border-gray-200 rounded-lg px-3 py-2 text-sm bg-white">
-                        <button type="submit" class="px-4 py-2 bg-gray-900 text-white text-sm rounded-lg">{{ __('site.search_button') }}</button>
-                    </form>
+                <div class="home-hero-grid px-6 py-7 sm:px-8">
+                    <div>
+                        <h1 class="home-hero-title text-gray-900 mb-3">{{ $siteTitle }}</h1>
+                        <p class="home-hero-copy text-gray-600">
+                            {{ $siteSubtitle !== '' ? $siteSubtitle : ($siteDescription !== '' ? $siteDescription : __('site.home_hero_fallback')) }}
+                        </p>
+                        <form method="get" action="{{ route('site.home') }}" class="mt-6 max-w-xl flex flex-wrap gap-2">
+                            <input type="search" name="search" value="{{ $search }}" placeholder="{{ __('site.search_placeholder') }}" class="flex-1 min-w-[12rem] border border-gray-200 rounded-lg px-3 py-2 text-sm bg-white">
+                            <button type="submit" class="px-4 py-2 bg-gray-900 text-white text-sm rounded-lg">{{ __('site.search_button') }}</button>
+                        </form>
+                    </div>
+                    <div class="geo-summary-card home-signal-card">
+                        <div class="geo-summary-head">
+                            <span class="geo-summary-eyebrow">Signal Desk</span>
+                            <h2 class="geo-summary-title">GEO AGENT</h2>
+                        </div>
+                        <dl class="geo-kv-grid">
+                            <div class="geo-kv-item">
+                                <dt>{{ __('site.home_featured') }}</dt>
+                                <dd>{{ $featuredArticles->count() }}</dd>
+                            </div>
+                            <div class="geo-kv-item">
+                                <dt>{{ __('site.home_latest') }}</dt>
+                                <dd>{{ $articles->count() }}</dd>
+                            </div>
+                        </dl>
+                    </div>
                 </div>
             </section>
         @endif

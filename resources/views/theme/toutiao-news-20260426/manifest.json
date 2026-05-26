@@ -1,8 +1,8 @@
 {
   "id": "toutiao-news-20260426",
-  "name": "Toutiao News Inspired",
-  "version": "1.0.0",
-  "description": "A Toutiao-inspired GEO AGENT frontend theme with a channel rail, news feed, compact cards, and right-side hot list.",
+  "name": "GEO AGENT Signal Desk",
+  "version": "2.1.0",
+  "description": "A GEO AGENT frontend theme with a signal-led hero, evidence feed, compact category navigation, and a right-side insight rail.",
   "templates": [
     "layout",
     "home",
@@ -11,7 +11,7 @@
   ],
   "preview": "/previews/toutiao-news-20260426/index.html",
   "notes": [
-    "Inspired by modern news portal layout patterns. Does not copy Toutiao assets, content, or proprietary code.",
+    "Uses an original GEO AGENT visual system instead of a news-portal clone.",
     "Keeps GEO AGENT Blade variables, SEO meta fields, markdown HTML rendering, category navigation, footer, and article routes intact."
   ]
 }

@@ -8,56 +8,56 @@
                 'desc' => __('admin.dashboard.navigation.ai_config_desc'),
                 'href' => route('admin.ai-models.index'),
                 'icon' => 'cpu',
-                'tone' => 'text-indigo-600 bg-indigo-50',
+                'tone' => 'agent-tone-cyan',
             ],
             [
                 'title' => __('admin.dashboard.navigation.materials_title'),
                 'desc' => __('admin.dashboard.navigation.materials_desc'),
                 'href' => route('admin.materials.index'),
                 'icon' => 'database',
-                'tone' => 'text-emerald-600 bg-emerald-50',
+                'tone' => 'agent-tone-green',
             ],
             [
                 'title' => __('admin.dashboard.navigation.url_import_title'),
                 'desc' => __('admin.dashboard.navigation.url_import_desc'),
                 'href' => route('admin.url-import'),
                 'icon' => 'link',
-                'tone' => 'text-cyan-600 bg-cyan-50',
+                'tone' => 'agent-tone-cyan',
             ],
             [
                 'title' => __('admin.dashboard.navigation.create_task_title'),
                 'desc' => __('admin.dashboard.navigation.create_task_desc'),
                 'href' => route('admin.tasks.create'),
                 'icon' => 'plus-circle',
-                'tone' => 'text-blue-600 bg-blue-50',
+                'tone' => 'agent-tone-green',
             ],
             [
                 'title' => __('admin.dashboard.navigation.articles_title'),
                 'desc' => __('admin.dashboard.navigation.articles_desc'),
                 'href' => route('admin.articles.index'),
                 'icon' => 'file-text',
-                'tone' => 'text-slate-700 bg-slate-100',
+                'tone' => 'agent-tone-graphite',
             ],
             [
                 'title' => __('admin.dashboard.navigation.site_settings_title'),
                 'desc' => __('admin.dashboard.navigation.site_settings_desc'),
                 'href' => route('admin.site-settings.index'),
                 'icon' => 'settings',
-                'tone' => 'text-amber-600 bg-amber-50',
+                'tone' => 'agent-tone-gold',
             ],
             [
                 'title' => __('admin.dashboard.navigation.analytics_title'),
                 'desc' => __('admin.dashboard.navigation.analytics_desc'),
                 'href' => route('admin.analytics'),
                 'icon' => 'bar-chart-3',
-                'tone' => 'text-violet-600 bg-violet-50',
+                'tone' => 'agent-tone-coral',
             ],
             [
                 'title' => __('admin.dashboard.navigation.prompt_config_title'),
                 'desc' => __('admin.dashboard.navigation.prompt_config_desc'),
                 'href' => route('admin.ai-prompts'),
                 'icon' => 'message-square-text',
-                'tone' => 'text-rose-600 bg-rose-50',
+                'tone' => 'agent-tone-coral',
                 'links' => [
                     ['label' => __('admin.dashboard.navigation.body_prompt_label'), 'href' => route('admin.ai-prompts')],
                     ['label' => __('admin.dashboard.navigation.special_prompt_label'), 'href' => route('admin.ai-special-prompts')],
@@ -68,7 +68,7 @@
                 'desc' => __('admin.dashboard.navigation.admin_users_desc'),
                 'href' => route('admin.admin-users.index'),
                 'icon' => 'users',
-                'tone' => 'text-slate-700 bg-slate-100',
+                'tone' => 'agent-tone-graphite',
             ],
         ];
 
@@ -78,42 +78,42 @@
                 'desc' => __('admin.dashboard.navigation.distribution_channels_desc'),
                 'href' => route('admin.distribution.index'),
                 'icon' => 'radio-tower',
-                'tone' => 'text-blue-600 bg-blue-50',
+                'tone' => 'agent-tone-green',
             ],
             [
                 'title' => __('admin.dashboard.navigation.create_channel_title'),
                 'desc' => __('admin.dashboard.navigation.create_channel_desc'),
                 'href' => route('admin.distribution.create'),
                 'icon' => 'square-plus',
-                'tone' => 'text-emerald-600 bg-emerald-50',
+                'tone' => 'agent-tone-cyan',
             ],
             [
                 'title' => __('admin.dashboard.navigation.distribution_jobs_title'),
                 'desc' => __('admin.dashboard.navigation.distribution_jobs_desc'),
                 'href' => route('admin.distribution.jobs'),
                 'icon' => 'list-checks',
-                'tone' => 'text-orange-600 bg-orange-50',
+                'tone' => 'agent-tone-gold',
             ],
             [
                 'title' => __('admin.dashboard.navigation.remote_content_title'),
                 'desc' => __('admin.dashboard.navigation.remote_content_desc'),
                 'href' => route('admin.distribution.jobs'),
                 'icon' => 'file-pen-line',
-                'tone' => 'text-rose-600 bg-rose-50',
+                'tone' => 'agent-tone-coral',
             ],
             [
                 'title' => __('admin.dashboard.navigation.create_task_title'),
                 'desc' => __('admin.dashboard.navigation.create_task_desc'),
                 'href' => route('admin.tasks.create'),
                 'icon' => 'workflow',
-                'tone' => 'text-slate-700 bg-slate-100',
+                'tone' => 'agent-tone-graphite',
             ],
             [
                 'title' => __('admin.dashboard.navigation.analytics_title'),
                 'desc' => __('admin.dashboard.navigation.analytics_desc'),
                 'href' => route('admin.analytics'),
                 'icon' => 'chart-no-axes-combined',
-                'tone' => 'text-violet-600 bg-violet-50',
+                'tone' => 'agent-tone-coral',
             ],
         ];
 
@@ -123,42 +123,69 @@
                 'desc' => __('admin.dashboard.skill_resources.template_desc'),
                 'href' => 'https://github.com/KevPH2026/GEO-AGENT/tree/main/resources/views/theme',
                 'icon' => 'layers-3',
-                'tone' => 'text-blue-600 bg-blue-50',
+                'tone' => 'agent-tone-green',
             ],
             [
                 'title' => __('admin.dashboard.skill_resources.design_title'),
                 'desc' => __('admin.dashboard.skill_resources.design_desc'),
                 'href' => 'https://github.com/KevPH2026/GEO-AGENT/tree/main/docs',
                 'icon' => 'palette',
-                'tone' => 'text-fuchsia-600 bg-fuchsia-50',
+                'tone' => 'agent-tone-coral',
             ],
             [
                 'title' => __('admin.dashboard.skill_resources.cli_title'),
                 'desc' => __('admin.dashboard.skill_resources.cli_desc'),
                 'href' => 'https://github.com/KevPH2026/GEO-AGENT',
                 'icon' => 'terminal',
-                'tone' => 'text-slate-700 bg-slate-100',
+                'tone' => 'agent-tone-graphite',
             ],
         ];
     @endphp
 
-    <div class="px-4 sm:px-0">
-        <div class="mb-8">
-            <h1 class="text-3xl font-bold text-gray-900">{{ __('admin.dashboard.navigation.heading') }}</h1>
-            <p class="mt-1 text-sm text-gray-600">{{ __('admin.dashboard.navigation.subtitle') }}</p>
-        </div>
+    <div class="admin-dashboard-page">
+        <section class="agent-command-hero">
+            <div class="agent-hero-panel">
+                <p class="agent-eyebrow">GEO AGENT</p>
+                <h1 class="agent-hero-title">{{ __('admin.dashboard.navigation.heading') }}</h1>
+                <p class="agent-hero-copy">{{ __('admin.dashboard.navigation.subtitle') }}</p>
+                <div class="agent-hero-actions">
+                    <a href="{{ route('admin.tasks.create') }}" class="agent-primary-action">
+                        <i data-lucide="plus" class="h-4 w-4"></i>
+                        {{ __('admin.dashboard.quick_start.task_button') }}
+                    </a>
+                    <a href="{{ route('admin.analytics') }}" class="agent-secondary-action">
+                        <i data-lucide="chart-no-axes-combined" class="h-4 w-4"></i>
+                        {{ __('admin.dashboard.navigation.analytics_title') }}
+                    </a>
+                </div>
+            </div>
+            <aside class="agent-signal-panel">
+                <div class="agent-signal-row">
+                    <span class="agent-signal-label">{{ __('admin.dashboard.navigation.single_site_title') }}</span>
+                    <span class="agent-signal-value">{{ count($singleSiteCards) }}</span>
+                </div>
+                <div class="agent-signal-row">
+                    <span class="agent-signal-label">{{ __('admin.dashboard.navigation.multi_site_title') }}</span>
+                    <span class="agent-signal-value">{{ count($multiSiteCards) }}</span>
+                </div>
+                <div class="agent-signal-row">
+                    <span class="agent-signal-label">{{ __('admin.dashboard.skill_resources.title') }}</span>
+                    <span class="agent-signal-value">{{ count($skillResourceCards) }}</span>
+                </div>
+            </aside>
+        </section>
 
-        <section class="mb-8 overflow-hidden rounded-lg bg-white shadow-sm ring-1 ring-gray-200">
-            <div class="border-b border-gray-100 px-6 py-5">
+        <section class="agent-runway mb-8">
+            <div class="agent-runway-header">
                 <p class="text-xs font-semibold uppercase tracking-[0.2em] text-blue-600">{{ __('admin.dashboard.quick_start.eyebrow') }}</p>
                 <h2 class="mt-2 text-xl font-semibold text-gray-900">{{ __('admin.dashboard.quick_start.title') }}</h2>
                 <p class="mt-2 max-w-3xl text-sm leading-6 text-gray-500">{{ __('admin.dashboard.quick_start.subtitle') }}</p>
             </div>
 
-            <div class="grid grid-cols-1 divide-y divide-gray-100 lg:grid-cols-3 lg:divide-x lg:divide-y-0">
-                <div class="p-6">
+            <div class="agent-runway-grid">
+                <div class="agent-runway-step">
                     <div class="flex items-start gap-4">
-                        <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-blue-600 text-sm font-semibold text-white">1</div>
+                        <div class="agent-step-number">1</div>
                         <div>
                             <h3 class="text-base font-semibold text-gray-900">{{ __('admin.dashboard.quick_start.api_title') }}</h3>
                             <p class="mt-2 text-sm leading-6 text-gray-500">{{ __('admin.dashboard.quick_start.api_desc') }}</p>
@@ -170,9 +197,9 @@
                     </div>
                 </div>
 
-                <div class="p-6">
+                <div class="agent-runway-step">
                     <div class="flex items-start gap-4">
-                        <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-emerald-600 text-sm font-semibold text-white">2</div>
+                        <div class="agent-step-number">2</div>
                         <div class="min-w-0 flex-1">
                             <h3 class="text-base font-semibold text-gray-900">{{ __('admin.dashboard.quick_start.material_title') }}</h3>
                             <p class="mt-2 text-sm leading-6 text-gray-500">{{ __('admin.dashboard.quick_start.material_desc') }}</p>
@@ -197,9 +224,9 @@
                     </div>
                 </div>
 
-                <div class="p-6">
+                <div class="agent-runway-step">
                     <div class="flex items-start gap-4">
-                        <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-900 text-sm font-semibold text-white">3</div>
+                        <div class="agent-step-number">3</div>
                         <div>
                             <h3 class="text-base font-semibold text-gray-900">{{ __('admin.dashboard.quick_start.task_title') }}</h3>
                             <p class="mt-2 text-sm leading-6 text-gray-500">{{ __('admin.dashboard.quick_start.task_desc') }}</p>
@@ -218,12 +245,12 @@
                 <h2 class="text-xl font-semibold text-gray-900">{{ __('admin.dashboard.navigation.single_site_title') }}</h2>
                 <p class="mt-1 text-sm text-gray-600">{{ __('admin.dashboard.navigation.single_site_desc') }}</p>
             </div>
-            <div class="grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-3">
+            <div class="agent-card-grid">
                 @foreach ($singleSiteCards as $card)
-                    <div class="rounded-lg bg-white p-5 shadow-sm ring-1 ring-gray-200 transition hover:-translate-y-0.5 hover:shadow-md">
+                    <div class="agent-link-card">
                         <a href="{{ $card['href'] }}" class="block">
                             <div class="flex items-start gap-4">
-                                <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg {{ $card['tone'] }}">
+                                <div class="agent-card-icon shrink-0 {{ $card['tone'] }}">
                                     <i data-lucide="{{ $card['icon'] }}" class="h-5 w-5"></i>
                                 </div>
                                 <div class="min-w-0">
@@ -236,7 +263,7 @@
                         @if (! empty($card['links']))
                             <div class="mt-4 flex flex-wrap gap-2 pl-14">
                                 @foreach ($card['links'] as $link)
-                                    <a href="{{ $link['href'] }}" class="rounded-full border border-gray-200 px-3 py-1 text-xs font-medium text-gray-600 hover:border-blue-200 hover:bg-blue-50 hover:text-blue-700">
+                                    <a href="{{ $link['href'] }}" class="rounded-full border border-gray-200 px-3 py-1 text-xs font-medium text-gray-600 hover:border-[#bfe8cf] hover:bg-[#eefbf3] hover:text-[#16845f]">
                                         {{ $link['label'] }}
                                     </a>
                                 @endforeach
@@ -252,11 +279,11 @@
                 <h2 class="text-xl font-semibold text-gray-900">{{ __('admin.dashboard.navigation.multi_site_title') }}</h2>
                 <p class="mt-1 text-sm text-gray-600">{{ __('admin.dashboard.navigation.multi_site_desc') }}</p>
             </div>
-            <div class="grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-3">
+            <div class="agent-card-grid">
                 @foreach ($multiSiteCards as $card)
-                    <a href="{{ $card['href'] }}" class="rounded-lg bg-white p-5 shadow-sm ring-1 ring-gray-200 transition hover:-translate-y-0.5 hover:shadow-md">
+                    <a href="{{ $card['href'] }}" class="agent-link-card">
                         <div class="flex items-start gap-4">
-                            <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg {{ $card['tone'] }}">
+                            <div class="agent-card-icon shrink-0 {{ $card['tone'] }}">
                                 <i data-lucide="{{ $card['icon'] }}" class="h-5 w-5"></i>
                             </div>
                             <div class="min-w-0">
@@ -274,11 +301,11 @@
                 <h2 class="text-xl font-semibold text-gray-900">{{ __('admin.dashboard.skill_resources.title') }}</h2>
                 <p class="mt-1 text-sm text-gray-600">{{ __('admin.dashboard.skill_resources.desc') }}</p>
             </div>
-            <div class="grid grid-cols-1 gap-5 lg:grid-cols-3">
+            <div class="agent-card-grid">
                 @foreach ($skillResourceCards as $card)
-                    <a href="{{ $card['href'] }}" target="_blank" rel="noopener noreferrer" class="rounded-lg bg-white p-5 shadow-sm ring-1 ring-gray-200 transition hover:-translate-y-0.5 hover:shadow-md">
+                    <a href="{{ $card['href'] }}" target="_blank" rel="noopener noreferrer" class="agent-link-card">
                         <div class="flex items-start gap-4">
-                            <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg {{ $card['tone'] }}">
+                            <div class="agent-card-icon shrink-0 {{ $card['tone'] }}">
                                 <i data-lucide="{{ $card['icon'] }}" class="h-5 w-5"></i>
                             </div>
                             <div class="min-w-0">

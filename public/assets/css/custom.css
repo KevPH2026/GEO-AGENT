@@ -299,7 +299,7 @@ html body div.prose-lg blockquote,
     margin-top: 2rem;
     margin-bottom: 1rem;
     line-height: 1.3;
-    letter-spacing: -0.025em;
+    letter-spacing: 0;
 }
 
 .prose h1 {
@@ -365,7 +365,7 @@ html body div.prose-lg blockquote,
 .page-intro-title {
     font-size: 2.15rem;
     line-height: 1.08;
-    letter-spacing: -0.04em;
+    letter-spacing: 0;
 }
 
 .home-hero {
@@ -384,7 +384,7 @@ html body div.prose-lg blockquote,
 .home-hero-title {
     font-size: 2.25rem;
     line-height: 1.08;
-    letter-spacing: -0.04em;
+    letter-spacing: 0;
     max-width: 12ch;
 }
 
@@ -413,7 +413,7 @@ html body div.prose-lg blockquote,
     font-size: 1.15rem;
     font-weight: 600;
     line-height: 1.1;
-    letter-spacing: -0.02em;
+    letter-spacing: 0;
 }
 
 .home-stat-label {
@@ -439,7 +439,7 @@ html body div.prose-lg blockquote,
 .entry-title {
     font-size: 1.34rem;
     line-height: 1.32;
-    letter-spacing: -0.028em;
+    letter-spacing: 0;
 }
 
 .entry-title a {
@@ -501,7 +501,7 @@ html body div.prose-lg blockquote,
 .article-hero-title {
     font-size: 2.65rem;
     line-height: 1.08;
-    letter-spacing: -0.05em;
+    letter-spacing: 0;
 }
 
 .article-kicker {
@@ -788,7 +788,7 @@ html body div.prose-lg blockquote,
 .article-prose h2 {
     font-size: 1.6rem;
     line-height: 1.25;
-    letter-spacing: -0.03em;
+    letter-spacing: 0;
     margin-top: 3rem;
     margin-bottom: 1rem;
 }
@@ -796,7 +796,7 @@ html body div.prose-lg blockquote,
 .article-prose h3 {
     font-size: 1.28rem;
     line-height: 1.35;
-    letter-spacing: -0.02em;
+    letter-spacing: 0;
     margin-top: 2.1rem;
     margin-bottom: 0.85rem;
 }
@@ -1162,4 +1162,123 @@ blockquote {
     .article-sticky-ad__button {
         width: 100%;
     }
+}
+
+/* GEO AGENT Signal Desk fallback theme */
+:root {
+    --agent-site-bg: #f4faf6;
+    --agent-site-ink: #17211d;
+    --agent-site-muted: #65736b;
+    --agent-site-line: #dbe8df;
+    --agent-site-green: #16845f;
+    --agent-site-coral: #ff6b4a;
+    --agent-site-cyan: #10a7b5;
+    --agent-site-graphite: #13201b;
+}
+
+body {
+    background:
+        linear-gradient(90deg, rgba(19, 32, 27, .04) 0, rgba(19, 32, 27, .04) 1px, transparent 1px, transparent 72px),
+        var(--agent-site-bg);
+    color: var(--agent-site-ink);
+}
+
+.site-header {
+    border-bottom: 0 !important;
+    background: var(--agent-site-graphite) !important;
+    box-shadow: 0 16px 40px rgba(19, 32, 27, .18);
+}
+
+.site-header a,
+.site-header button {
+    color: #d8e8df !important;
+}
+
+.site-header a:hover,
+.site-header button:hover {
+    color: #fff !important;
+}
+
+.site-brand-mark {
+    display: inline-block;
+    width: 34px;
+    height: 34px;
+    margin-right: 10px;
+    border-radius: 13px;
+    background: linear-gradient(135deg, var(--agent-site-green), var(--agent-site-cyan));
+    vertical-align: middle;
+    box-shadow: 0 12px 26px rgba(16, 167, 181, .22);
+}
+
+.home-hero {
+    position: relative;
+    overflow: hidden;
+    border-color: var(--agent-site-line) !important;
+    border-radius: 26px !important;
+    background: rgba(255, 255, 255, .94) !important;
+    box-shadow: 0 18px 48px rgba(18, 32, 27, .08);
+}
+
+.home-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 7px;
+    background: linear-gradient(90deg, var(--agent-site-green), var(--agent-site-cyan), var(--agent-site-coral));
+}
+
+.home-hero-title {
+    max-width: 12em;
+    color: var(--agent-site-ink) !important;
+    font-size: 4rem;
+    line-height: .98;
+    letter-spacing: 0;
+}
+
+.home-hero-copy,
+.entry-summary {
+    color: var(--agent-site-muted) !important;
+}
+
+.home-signal-card {
+    align-self: stretch;
+    border-color: var(--agent-site-line);
+}
+
+.home-hero button,
+.article-shell a.bg-gray-900,
+.read-more-btn:hover {
+    background: var(--agent-site-graphite) !important;
+    border-color: var(--agent-site-graphite) !important;
+}
+
+.entry-card {
+    display: grid;
+    border-color: var(--agent-site-line);
+    border-radius: 22px;
+    box-shadow: 0 14px 34px rgba(18, 32, 27, .06);
+}
+
+.entry-title a:hover {
+    color: var(--agent-site-green);
+}
+
+@media (max-width: 640px) {
+    .home-hero-title {
+        font-size: 2.5rem;
+    }
+}
+
+.pill-tag {
+    background: #dff7ea;
+    color: var(--agent-site-green);
+}
+
+.site-footer {
+    border-top: 0 !important;
+    background: var(--agent-site-graphite) !important;
+}
+
+.site-footer p {
+    color: #b7cbbf !important;
 }

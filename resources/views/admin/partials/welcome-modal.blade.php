@@ -5,11 +5,11 @@
             --admin-welcome-section-size: 16px;
             --admin-welcome-body-size: 14px;
             --admin-welcome-body-leading: 1.52;
-            --admin-welcome-ink: #141413;
-            --admin-welcome-body: #3d3d3a;
-            --admin-welcome-muted: #5e5d59;
-            --admin-welcome-brand: #1B365D;
-            --admin-welcome-border: #e8e5da;
+            --admin-welcome-ink: #17211d;
+            --admin-welcome-body: #32443a;
+            --admin-welcome-muted: #65736b;
+            --admin-welcome-brand: #16845f;
+            --admin-welcome-border: #dbe8df;
             max-width: 860px;
             background: #ffffff;
             color: var(--admin-welcome-body);
@@ -31,7 +31,7 @@
 
         #admin-welcome-subtitle {
             margin-top: 12px;
-            border-left: 3px solid #1B365D;
+            border-left: 3px solid #16845f;
             padding-left: 14px;
             color: var(--admin-welcome-muted);
             font-size: var(--admin-welcome-body-size);
@@ -55,7 +55,7 @@
 
         #admin-welcome-content .admin-welcome-section-title {
             margin: 18px 0 8px;
-            border-left: 3px solid #1B365D;
+            border-left: 3px solid #16845f;
             padding-left: 10px;
             font-family: ui-serif, "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", Georgia, serif;
             font-size: var(--admin-welcome-section-size);
@@ -96,15 +96,15 @@
     <div id="admin-welcome-modal" class="hidden fixed inset-0 z-[70]">
         <div class="absolute inset-0 bg-slate-950/40 backdrop-blur-sm"></div>
         <div class="relative flex min-h-full items-center justify-center p-4 sm:p-6 lg:p-8">
-            <div data-kami-document class="admin-welcome-document w-full overflow-hidden rounded-2xl border border-[#e8e5da] bg-white shadow-[0_24px_80px_rgba(20,20,19,0.14)] ring-1 ring-[#e8e5da]">
-                <div class="border-b border-[#e8e5da] bg-white px-5 py-3.5 sm:px-7">
+            <div data-kami-document class="admin-welcome-document w-full overflow-hidden rounded-2xl border border-[#dbe8df] bg-white shadow-[0_24px_80px_rgba(18,32,27,0.14)] ring-1 ring-[#dbe8df]">
+                <div class="border-b border-[#dbe8df] bg-white px-5 py-3.5 sm:px-7">
                     <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
                         <div>
-                            <div id="admin-welcome-badge" class="admin-welcome-meta-text inline-flex rounded-full bg-[#EEF2F7] px-2.5 py-1 font-semibold text-[#1B365D]"></div>
+                            <div id="admin-welcome-badge" class="admin-welcome-meta-text inline-flex rounded-full bg-[#dff7ea] px-2.5 py-1 font-semibold text-[#16845f]"></div>
                         </div>
                         <div class="flex items-center gap-2 self-start sm:self-auto">
-                            <button type="button" data-welcome-switch class="admin-welcome-meta-text rounded-full border border-[#d1cfc5] bg-white px-3 py-1.5 font-medium text-[#3d3d3a] hover:border-[#1B365D] hover:text-[#1B365D]"></button>
-                            <button type="button" data-welcome-close class="admin-welcome-meta-text rounded-full border border-[#d1cfc5] bg-white px-3 py-1.5 font-medium text-[#3d3d3a] hover:bg-[#f7f6f1]"></button>
+                            <button type="button" data-welcome-switch class="admin-welcome-meta-text rounded-full border border-[#dbe8df] bg-white px-3 py-1.5 font-medium text-[#32443a] hover:border-[#16845f] hover:text-[#16845f]"></button>
+                            <button type="button" data-welcome-close class="admin-welcome-meta-text rounded-full border border-[#dbe8df] bg-white px-3 py-1.5 font-medium text-[#32443a] hover:bg-[#f4faf6]"></button>
                         </div>
                     </div>
                 </div>
@@ -116,12 +116,12 @@
                         <div id="admin-welcome-content" class="admin-welcome-document-body space-y-4"></div>
                     </article>
 
-                    <div class="admin-welcome-reader mx-auto mt-7 border-t border-[#e8e5da] pt-4">
+                    <div class="admin-welcome-reader mx-auto mt-7 border-t border-[#dbe8df] pt-4">
                         <p id="admin-welcome-links-label" class="admin-welcome-meta-text text-[#5e5d59]"></p>
                         <div class="mt-3 flex flex-wrap gap-2">
-                            <a id="admin-welcome-link-x" class="admin-welcome-meta-text inline-flex items-center rounded-full bg-[#EEF2F7] px-3 py-1.5 font-medium text-[#1B365D] ring-1 ring-[#d1cfc5] hover:bg-[#E4ECF5]" target="_blank" rel="noopener noreferrer"></a>
-                            <a id="admin-welcome-link-github" class="admin-welcome-meta-text inline-flex items-center rounded-full bg-[#EEF2F7] px-3 py-1.5 font-medium text-[#1B365D] ring-1 ring-[#d1cfc5] hover:bg-[#E4ECF5]" target="_blank" rel="noopener noreferrer"></a>
-                            <a id="admin-welcome-link-changelog" class="admin-welcome-meta-text inline-flex items-center rounded-full bg-[#EEF2F7] px-3 py-1.5 font-medium text-[#1B365D] ring-1 ring-[#d1cfc5] hover:bg-[#E4ECF5]" target="_blank" rel="noopener noreferrer"></a>
+                            <a id="admin-welcome-link-x" class="admin-welcome-meta-text inline-flex items-center rounded-full bg-[#dff7ea] px-3 py-1.5 font-medium text-[#16845f] ring-1 ring-[#dbe8df] hover:bg-[#c9f0d8]" target="_blank" rel="noopener noreferrer"></a>
+                            <a id="admin-welcome-link-github" class="admin-welcome-meta-text inline-flex items-center rounded-full bg-[#dff7ea] px-3 py-1.5 font-medium text-[#16845f] ring-1 ring-[#dbe8df] hover:bg-[#c9f0d8]" target="_blank" rel="noopener noreferrer"></a>
+                            <a id="admin-welcome-link-changelog" class="admin-welcome-meta-text inline-flex items-center rounded-full bg-[#dff7ea] px-3 py-1.5 font-medium text-[#16845f] ring-1 ring-[#dbe8df] hover:bg-[#c9f0d8]" target="_blank" rel="noopener noreferrer"></a>
                         </div>
                     </div>
                 </div>

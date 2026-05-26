@@ -1,9 +1,5 @@
 /**
- * 飞书宝藏库 - 主要JavaScript功能
- * 
- * @author 姚金刚
- * @version 1.0
- * @date 2025-10-03
+ * GEO AGENT frontend interactions.
  */
 
 (function() {
@@ -413,11 +409,11 @@
             lucide.createIcons();
         }
 
-        console.log('飞书宝藏库已初始化完成');
+        console.log('GEO AGENT frontend initialized');
     }
 
     // 导出到全局
-    window.FeishuTreasure = {
+    window.GeoAgentFrontend = {
         Utils,
         Toast,
         Search,

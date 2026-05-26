@@ -51,7 +51,23 @@
                     <p class="tt-page-desc">{{ $pageDescription }}</p>
                 </div>
             @else
-                @if($homepageSlides->isNotEmpty())
+                @if($isDefaultHome)
+                    <section class="tt-page-head tt-signal-hero">
+                        <div class="tt-page-kicker">GEO AGENT Signal Desk</div>
+                        <h1 class="tt-page-title">{{ $siteTitle }}</h1>
+                        @if($siteDescription !== '' || $siteSubtitle !== '')
+                            <p class="tt-page-desc">{{ $siteSubtitle !== '' ? $siteSubtitle : $siteDescription }}</p>
+                        @endif
+                        <form method="get" action="{{ route('site.home') }}" class="tt-hero-search">
+                            <input type="search" name="search" value="{{ $search }}" placeholder="{{ __('site.search_placeholder') }}">
+                            <button type="submit">
+                                <i data-lucide="search" class="h-4 w-4"></i>
+                                {{ __('site.search_button') }}
+                            </button>
+                        </form>
+                    </section>
+                @endif
+                @if($isDefaultHome && $homepageSlides->isNotEmpty())
                     <section class="tt-home-poster-carousel" data-home-poster-carousel>
                         @foreach($homepageSlides as $slide)
                             @php
@@ -84,7 +100,7 @@
                         @endif
                     </section>
                 @endif
-                @if($homepageHotArticles->isNotEmpty())
+                @if($isDefaultHome && $homepageHotArticles->isNotEmpty())
                     <div class="tt-hot-carousel" data-hot-carousel>
                         @foreach($homepageHotArticles as $hotArticle)
                             <a href="{{ route('site.article', $hotArticle->slug) }}" class="tt-breaking {{ $loop->first ? 'is-active' : '' }}" data-hot-slide>

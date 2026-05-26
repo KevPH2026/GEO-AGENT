@@ -395,7 +395,7 @@ class AdminDistributionPageTest extends TestCase
             ->assertSee('静态文件模式')
             ->assertSee('伪静态模式')
             ->assertSee('默认前台模板')
-            ->assertSee('Toutiao News Inspired')
+            ->assertSee('GEO AGENT Signal Desk')
             ->assertSee('更新目标站点')
             ->assertSee('覆盖新版站点包后')
             ->assertSee(route('admin.distribution.sync-settings', ['channelId' => (int) $channel->id]), false);
