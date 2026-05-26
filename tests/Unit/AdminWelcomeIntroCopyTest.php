@@ -6,18 +6,18 @@ use Tests\TestCase;
 
 class AdminWelcomeIntroCopyTest extends TestCase
 {
-    public function test_intro_copy_is_updated_for_version_2_first_deployment_guide(): void
+    public function test_intro_copy_is_updated_for_launch_checklist(): void
     {
         /** @var array<string, array<string, mixed>> $copy */
         $copy = require app_path('Support/AdminWelcome/intro_copy.php');
 
-        $this->assertSame('GEO AGENT 2.0 首次部署说明', $copy['zh-CN']['letter']['title']);
-        $this->assertSame('GEO AGENT 2.0 First Deployment Guide', $copy['en']['letter']['title']);
-        $this->assertStringContainsString('分发管理', $this->flattenCopy($copy['zh-CN']['letter']['blocks']));
-        $this->assertStringContainsString('数据分析', $this->flattenCopy($copy['zh-CN']['letter']['blocks']));
-        $this->assertStringContainsString('Distribution management', $this->flattenCopy($copy['en']['letter']['blocks']));
-        $this->assertStringContainsString('Analytics', $this->flattenCopy($copy['en']['letter']['blocks']));
-        $this->assertStringContainsString('首次部署说明', $copy['zh-CN']['meta']['badge']);
+        $this->assertSame('GEO AGENT 启动校准清单', $copy['zh-CN']['letter']['title']);
+        $this->assertSame('GEO AGENT Launch Checklist', $copy['en']['letter']['title']);
+        $this->assertStringContainsString('多站点分发', $this->flattenCopy($copy['zh-CN']['letter']['blocks']));
+        $this->assertStringContainsString('复盘数据', $this->flattenCopy($copy['zh-CN']['letter']['blocks']));
+        $this->assertStringContainsString('multi-site delivery', $this->flattenCopy($copy['en']['letter']['blocks']));
+        $this->assertStringContainsString('feedback loops', $copy['en']['letter']['subtitle']);
+        $this->assertStringContainsString('启动校准', $copy['zh-CN']['meta']['badge']);
     }
 
     public function test_welcome_modal_uses_compact_white_kami_document_layout(): void

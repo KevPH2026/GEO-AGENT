@@ -1,14 +1,14 @@
 {
-  "version": "2.0",
-  "release_date": "2026-05-21",
+  "version": "2.1.0",
+  "release_date": "2026-05-26",
   "release_type": "feature",
   "payload": {
-    "title_zh": "GEO AGENT v2.0",
-    "title_en": "GEO AGENT v2.0",
-    "summary_zh": "GEO AGENT 2.0 强化后台运营闭环，补充分发管理、目标渠道站点包、静态页面生成、远端设置同步、分发队列与日志可见性，并将首次安装后的后台说明改为部署检查清单。",
-    "summary_en": "GEO AGENT 2.0 strengthens the admin operating loop with distribution management, target-site packages, static page generation, remote settings sync, distribution queue visibility, richer logs, and a first-deployment admin guide.",
-    "upgrade_tip_zh": "升级前请备份数据库、.env、uploads、storage 和目标渠道站点包；升级后请重新清理配置/视图缓存，并按分发管理页面提示重新下载目标站点包。",
-    "upgrade_tip_en": "Before upgrading, back up your database, .env, uploads, storage, and target-site packages. After upgrading, clear config/view caches and download the refreshed target-site package from Distribution Management.",
+    "title_zh": "GEO AGENT Standalone Release",
+    "title_en": "GEO AGENT Standalone Release",
+    "summary_zh": "GEO AGENT 2.1 重新整理项目文案、欢迎说明、版本元数据和全套文档截图，形成独立项目发布口径。",
+    "summary_en": "GEO AGENT 2.1 refreshes public copy, welcome guidance, release metadata, and every documentation screenshot for a standalone project launch.",
+    "upgrade_tip_zh": "升级前请备份数据库、.env、uploads 和 storage；升级后请清理配置与视图缓存，并重新检查后台站点设置。",
+    "upgrade_tip_en": "Back up the database, .env, uploads, and storage before upgrading. Clear config/view caches afterwards and review Site Settings.",
     "release_url": "https://github.com/KevPH2026/GEO-AGENT",
     "changelog_url_zh": "https://github.com/KevPH2026/GEO-AGENT/blob/main/docs/CHANGELOG.md",
     "changelog_url_en": "https://github.com/KevPH2026/GEO-AGENT/blob/main/docs/CHANGELOG_en.md"
