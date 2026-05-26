@@ -45,6 +45,20 @@ GEO AGENT is built for teams that need more than a text generator. It helps deci
 
 ---
 
+## Marketing Visuals
+
+<table>
+  <tr>
+    <td colspan="2"><img src="../../docs/images/marketing/geo-agent-hero.png" alt="GEO AGENT horizontal marketing banner" /><br /><sub>Launch Banner</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="../../docs/images/marketing/geo-agent-social-card.png" alt="GEO AGENT square marketing card" /><br /><sub>Social Card</sub></td>
+    <td width="50%"><img src="../../docs/images/marketing/geo-agent-launch-poster.png" alt="GEO AGENT vertical launch poster" /><br /><sub>Launch Poster</sub></td>
+  </tr>
+</table>
+
+---
+
 ## Operating Flow
 
 1. Import validated source material.

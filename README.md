@@ -47,6 +47,20 @@ GEO AGENT 是一个面向 AI 搜索时代的内容运营中枢。它把可信资
 
 ---
 
+## 营销素材
+
+<table>
+  <tr>
+    <td colspan="2"><img src="docs/images/marketing/geo-agent-hero.png" alt="GEO AGENT 横版营销图" /><br /><sub>横版发布 Banner</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/images/marketing/geo-agent-social-card.png" alt="GEO AGENT 方形营销图" /><br /><sub>方形社媒图</sub></td>
+    <td width="50%"><img src="docs/images/marketing/geo-agent-launch-poster.png" alt="GEO AGENT 竖版营销海报" /><br /><sub>竖版发布海报</sub></td>
+  </tr>
+</table>
+
+---
+
 ## 推荐工作流
 
 1. **导入资料**：把产品说明、FAQ、案例、竞品对比和内部知识整理到知识库。
